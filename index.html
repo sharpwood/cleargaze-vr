@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ClearGaze VR</title>
+  <style>
+    :root {
+      --bg: #f2f4f3;
+      --card: #fcfcfa;
+      --ink: #203235;
+      --muted: #526668;
+      --teal: #087f79;
+      --mint: #d9efeb;
+      --sand: #f4eee3;
+      --amber: #964814;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans SC", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 10px 30px rgba(32, 50, 53, 0.07);
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--mint);
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .lang-btn {
+      background: #e7eceb;
+      color: var(--ink);
+      border: none;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .lang-btn:hover { background: var(--mint); color: var(--teal); }
+    h1 { margin: 6px 0 6px; font-size: 30px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 28px; font-size: 19px; color: var(--teal); }
+    p, li { color: var(--ink); font-size: 15.5px; }
+    ul { padding-left: 22px; }
+    .notice {
+      background: var(--sand);
+      border-left: 4px solid var(--amber);
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 22px 0;
+      color: var(--ink);
+    }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid #e3e8e5;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 24px 20px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="topbar">
+        <span class="badge">ClearGaze VR · com.eyeshealth.questtrainer</span>
+        <button class="lang-btn" id="toggleLang" onclick="toggleLanguage()">切换为简体中文</button>
+      </div>
+
+      <!-- ENGLISH (Default for Meta Horizon Store Review) -->
+      <div id="content-en">
+        <h1>Privacy Policy</h1>
+        <div class="meta">Effective Date: December 27, 2026 &nbsp;|&nbsp; App: ClearGaze VR (Meta Horizon OS / Quest)</div>
+
+        <p>
+          <strong>ClearGaze VR</strong> ("the App") is committed to protecting your privacy. The App is designed
+          as an offline-first VR visual wellness and binocular focus practice tool. <strong>We do not collect, store,
+          transmit, sell, or share any personal data on external servers.</strong>
+        </p>
+
+        <div class="notice">
+          <strong>Wellness &amp; Age Notice (Ages 10+):</strong> ClearGaze VR is intended for users aged 10 and older
+          (preteens aged 10–12 should use Meta Quest under parent or guardian supervision). It is <strong>not a medical
+          device</strong> and is not intended to diagnose, treat, cure, or prevent any eye condition.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>We do <strong>not</strong> require user accounts, sign-ups, or cloud profiles. We do <strong>not</strong> collect:</p>
+        <ul>
+          <li>Names, email addresses, phone numbers, or other personally identifiable information (PII).</li>
+          <li>Camera, microphone, eye-tracking, spatial room-mesh, or biometric data.</li>
+          <li>Advertising IDs, behavioral analytics, or third-party tracking telemetry.</li>
+        </ul>
+
+        <h2>2. Data Stored Strictly On Your Device</h2>
+        <p>To support your daily practice locally on your Meta Quest headset, the App stores the following data strictly in local on-device storage (<code>Application.persistentDataPath</code> / <code>PlayerPrefs</code>):</p>
+        <ul>
+          <li><strong>Practice Preferences &amp; Logs:</strong> Selected language, comfort settings (contrast balance, daily session goal), and local session duration/score logs.</li>
+          <li><strong>Optional Local-Network Media Settings:</strong> If you choose to connect your own home LAN NAS (SMB/WebDAV) inside Dichoptic Theater, the server address and encrypted credentials (AES-256-CBC + HMAC-SHA256, bound to your device) are stored solely on your headset.</li>
+        </ul>
+        <p>None of this local data is ever sent to us or any third party.</p>
+
+        <h2>3. Permissions &amp; Network Usage</h2>
+        <ul>
+          <li><strong>Meta Platform Entitlement Check:</strong> On startup, the App invokes the official Meta Horizon Platform SDK solely to verify that the headset holds a valid Meta Horizon Store license.</li>
+          <li><strong>Local Network / Internet Permission:</strong> Used exclusively for optional user-configured local LAN NAS streaming (SMB/WebDAV) and the embedded loopback media proxy (<code>127.0.0.1</code>). External internet cleartext traffic is blocked by Android Network Security Config.</li>
+          <li><strong>Local Media Read (Optional):</strong> Requested only when browsing videos stored in your headset's local <code>Movies</code> or <code>Download</code> folders.</li>
+        </ul>
+
+        <h2>4. Children's &amp; Preteens' Privacy (COPPA / GDPR-K)</h2>
+        <p>
+          In accordance with Meta Horizon platform policies, the App is intended for users aged 10 and older and is not
+          directed to children under 10. Because the App collects zero personal data and includes no social chat,
+          analytics, or third-party advertising SDKs, no personal information from preteens (ages 10–12) or any other
+          users is collected or shared.
+        </p>
+
+        <h2>5. Data Deletion &amp; User Control</h2>
+        <p>
+          Because all preferences and logs reside exclusively on your headset, you can delete all App data at any time
+          by clearing app storage in Meta Quest Settings or uninstalling the App.
+        </p>
+
+        <h2>6. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or data deletion, please contact us at:<br />
+          <strong>Email:</strong> <a href="mailto:nirvanavr@outlook.com" id="contact-email-en" style="color: var(--teal); text-decoration: none; font-weight: 600;">nirvanavr@outlook.com</a>
+        </p>
+      </div>
+
+      <!-- SIMPLIFIED CHINESE -->
+      <div id="content-zh" class="hidden">
+        <h1>隐私政策</h1>
+        <div class="meta">生效日期：2026年12月27日 &nbsp;|&nbsp; 应用：ClearGaze VR（明眸视觉训练 VR）</div>
+
+        <p>
+          <strong>ClearGaze VR</strong>（下称“本应用”）高度重视用户隐私保护。本应用采用离线优先设计，
+          <strong>不会向任何外部服务器收集、存储、上传、出售或共享您的个人数据。</strong>
+        </p>
+
+        <div class="notice">
+          <strong>适用年龄与非医疗声明（10岁及以上）：</strong>本应用面向 10 岁及以上用户（10–12 岁青少年请在家长或监护人指导下使用 Meta Quest）。本应用<strong>并非医疗器械</strong>，不用于诊断、治疗、缓解或治愈任何眼部疾病。
+        </div>
+
+        <h2>1. 我们不收集的信息</h2>
+        <p>本应用无需注册账号，不会收集以下任何数据：</p>
+        <ul>
+          <li>姓名、邮箱、手机号等可识别个人身份的信息（PII）。</li>
+          <li>摄像头画面、麦克风录音、眼动追踪、空间扫描网格或生物特征数据。</li>
+          <li>广告标识符、行为统计遥测或任何第三方广告/分析 SDK 数据。</li>
+        </ul>
+
+        <h2>2. 仅保存在本机本地的数据</h2>
+        <p>为支持您的日常使用，本应用仅在您的 Quest 头显本地存储以下数据，永不上传：</p>
+        <ul>
+          <li><strong>练习偏好与记录：</strong>所选显示语言、舒适参数（主导眼对比度平衡、每日目标时长）及本地练习时长/记录日志。</li>
+          <li><strong>可选局域网 NAS 配置：</strong>如您在“分视互补影院”中主动连接个人家庭局域网 NAS（SMB/WebDAV），相关地址及凭据仅使用设备绑定密钥（AES-256-CBC + HMAC-SHA256）加密保存在本机本地。</li>
+        </ul>
+
+        <h2>3. 权限与网络用途说明</h2>
+        <ul>
+          <li><strong>Meta 平台授权校验：</strong>启动时调用官方 Meta Horizon Platform SDK，仅用于验证应用拥有合法的 Meta Horizon Store 授权。</li>
+          <li><strong>网络权限：</strong>仅用于用户主动配置的家庭局域网 NAS 视频串流及本机回环代理（<code>127.0.0.1</code>）。外部明文 HTTP 流量已通过 Android Network Security Config 禁止。</li>
+          <li><strong>本地视频读取（可选）：</strong>仅在您选择播放头显本地 <code>Movies</code> / <code>Download</code> 目录影片时请求。</li>
+        </ul>
+
+        <h2>4. 青少年与儿童隐私保护（COPPA）</h2>
+        <p>
+          本应用严格遵循 Meta Horizon 平台年龄规范，面向 10 岁及以上用户，不面向 10 岁以下儿童。应用内无社交聊天、无广告、无数据上报，不收集任何 10–12 岁青少年或其他用户的个人数据。
+        </p>
+
+        <h2>5. 数据删除</h2>
+        <p>
+          所有数据均仅存于您的头显本地。您可随时在 Quest 系统设置中清除本应用存储数据，或直接卸载本应用以彻底删除全部本地记录。
+        </p>
+
+        <h2>6. 联系我们</h2>
+        <p>
+          如对本隐私政策有任何疑问，请联系开发者支持邮箱：<br />
+          <strong>邮箱：</strong> <a href="mailto:nirvanavr@outlook.com" style="color: var(--teal); text-decoration: none; font-weight: 600;">nirvanavr@outlook.com</a>
+        </p>
+      </div>
+
+      <footer>
+        &copy; 2026 EyesHealth / ClearGaze VR. All rights reserved.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    let current = 'en';
+    function toggleLanguage() {
+      current = current === 'en' ? 'zh' : 'en';
+      document.getElementById('content-en').classList.toggle('hidden', current !== 'en');
+      document.getElementById('content-zh').classList.toggle('hidden', current !== 'zh');
+      document.getElementById('toggleLang').textContent = current === 'en' ? '切换为简体中文' : 'Switch to English';
+    }
+  </script>
+</body>
+</html>
